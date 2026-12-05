@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GridSift Privacy Policy. Learn how GridSift handles webpage table data and browser permissions.">
+  <meta name="theme-color" content="#f5f0e7">
+  <title>Privacy Policy — GridSift</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js"></script>
+  <script defer src="shared.js"></script>
+  <style>
+    .policy-hero { padding: 104px 0 62px; max-width: 920px; }
+    .policy-hero h1 { font-size: clamp(54px, 7vw, 88px); margin: 28px 0 20px; }
+    .policy-meta { display:flex; gap:24px; flex-wrap:wrap; margin-top:30px; color:var(--muted); font:11px var(--mono); letter-spacing:.06em; text-transform:uppercase; }
+    .policy-layout { display:grid; grid-template-columns:240px minmax(0, 760px); gap:9%; align-items:start; padding:20px 0 120px; }
+    .policy-aside { position:sticky; top:28px; padding-top:8px; }
+    .policy-aside .eyebrow { margin-bottom:20px; }
+    .policy-aside a { display:block; padding:9px 0; color:#77736d; font-size:13px; transition:color .2s; }
+    .policy-aside a:hover { color:var(--orange); }
+    .policy-content { min-width:0; }
+    .policy-intro { padding:28px 30px; background:var(--paper2); margin-bottom:54px; }
+    .policy-intro p { margin:0; color:#625e58; line-height:1.85; font-size:15px; }
+    .policy-section { padding:0 0 34px; margin:0 0 34px; border-bottom:1px solid var(--line); scroll-margin-top:30px; }
+    .policy-section:last-of-type { border-bottom:0; }
+    .policy-section .section-number { display:block; color:var(--orange); font:11px var(--mono); letter-spacing:.1em; margin-bottom:14px; }
+    .policy-section h2 { font-size:clamp(27px,3vw,36px); margin:0 0 16px; letter-spacing:-.055em; }
+    .policy-section p, .policy-section li { color:#6f6a63; font-size:14px; line-height:1.9; }
+    .policy-section p { margin-bottom:13px; }
+    .policy-section ul { padding-left:19px; margin:12px 0 0; }
+    .policy-section li { padding:3px 0 3px 4px; }
+    .policy-section li::marker { color:var(--orange); }
+    .policy-callout { border-left:2px solid var(--orange); padding:5px 0 5px 18px; margin:20px 0 0; color:#625e58; font-size:13px; line-height:1.8; }
+    .policy-contact { background:var(--dark); color:var(--light); padding:28px 30px; margin-top:12px; }
+    .policy-contact .eyebrow { color:#b9b1a5; margin-bottom:14px; }
+    .policy-contact p { color:#c1b9ad; font-size:14px; line-height:1.8; margin-bottom:18px; }
+    .policy-contact a { color:var(--light); border-bottom:1px solid #716b61; padding-bottom:3px; }
+    .policy-contact a:hover { color:var(--orange); }
+    @media(max-width:800px) {
+      .policy-layout { grid-template-columns:1fr; gap:34px; padding-bottom:80px; }
+      .policy-aside { position:static; display:flex; flex-wrap:wrap; gap:4px 18px; border-bottom:1px solid var(--line); padding-bottom:18px; }
+      .policy-aside .eyebrow { width:100%; margin-bottom:6px; }
+      .policy-aside a { padding:5px 0; }
+      .policy-hero { padding:78px 0 45px; }
+    }
+    @media(max-width:640px) {
+      .policy-hero h1 { font-size:52px; }
+      .policy-intro, .policy-contact { padding:23px 21px; }
+      .policy-meta { gap:12px 18px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      *, *::before, *::after { transition-duration:.01ms !important; animation-duration:.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><img src="assets/gridsift-mark.svg" alt=""><span>GridSift</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Product</a>
+        <a href="about.html">About</a>
+        <a href="support.html">Support</a>
+        <a class="button" data-store href="#">Get GridSift <span class="arrow">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap policy-hero">
+      <div class="eyebrow">Clear by design</div>
+      <h1>Your data.<br><span class="accent">Your browser.</span></h1>
+      <p class="lead">This page explains what GridSift accesses, how the extension uses that access, and what happens when you copy or export a table.</p>
+      <div class="policy-meta">
+        <span>Privacy policy</span>
+        <span>Last updated: 5 December 2026</span>
+        <span>Product: GridSift</span>
+      </div>
+    </section>
+
+    <section class="wrap policy-layout">
+      <aside class="policy-aside" aria-label="Privacy policy sections">
+        <div class="eyebrow">On this page</div>
+        <a href="#overview">Overview</a>
+        <a href="#information">Information accessed</a>
+        <a href="#use">How data is used</a>
+        <a href="#sharing">Sharing and sale</a>
+        <a href="#storage">Storage and retention</a>
+        <a href="#permissions">Browser permissions</a>
+        <a href="#children">Children's privacy</a>
+        <a href="#changes">Policy changes</a>
+        <a href="#contact">Contact</a>
+      </aside>
+
+      <article class="policy-content">
+        <div class="policy-intro" id="overview">
+          <p><strong>In short:</strong> GridSift is designed to process webpage table data locally in your browser. It does not require an account. The extension uses the permissions described below to detect tables on the page you choose to scan and to carry out actions you request, such as copying or downloading a CSV file.</p>
+        </div>
+
+        <section class="policy-section" id="information">
+          <span class="section-number">01 / INFORMATION ACCESSED</span>
+          <h2>What GridSift accesses</h2>
+          <p>When you choose to scan the current page, GridSift accesses the page's document content to find HTML tables and read the information needed to display them. This can include table headings, rows, cell text, and table structure.</p>
+          <p>GridSift does not need you to create an account or submit your name, email address, or other profile information to use its core table-extraction features.</p>
+        </section>
+
+        <section class="policy-section" id="use">
+          <span class="section-number">02 / HOW DATA IS USED</span>
+          <h2>What happens to extracted data</h2>
+          <p>Extracted table content is used to show detected tables and their previews inside the extension. When you choose an available action, GridSift can also prepare the selected table for copying or CSV export.</p>
+          <ul>
+            <li><strong>Scan:</strong> reads tables from the active page after you initiate a scan.</li>
+            <li><strong>Preview:</strong> displays the selected table so you can review its contents.</li>
+            <li><strong>Copy:</strong> places the selected table data on your clipboard in a spreadsheet-friendly format when you request it.</li>
+            <li><strong>Download:</strong> creates a CSV file from the selected table when you request it.</li>
+          </ul>
+          <p>GridSift is intended to process this information locally in your browser. The extension's table-extraction feature does not send the extracted table contents to The Last Commit's servers.</p>
+        </section>
+
+        <section class="policy-section" id="sharing">
+          <span class="section-number">03 / SHARING AND SALE</span>
+          <h2>We don't sell your table data</h2>
+          <p>The Last Commit does not sell extracted table contents or share them with third parties for advertising. GridSift's core extraction workflow is not designed to transmit the contents of scanned tables to an external service.</p>
+          <p>If a future version introduces a feature that changes these data practices, this policy will be updated before or alongside that change.</p>
+        </section>
+
+        <section class="policy-section" id="storage">
+          <span class="section-number">04 / STORAGE AND RETENTION</span>
+          <h2>Where information is kept</h2>
+          <p>GridSift does not maintain a server-side database of the tables you scan. Copied data is handled by your browser's clipboard, and CSV files are saved through your browser's download functionality.</p>
+          <p>Any local or temporary data held by the browser or extension is subject to your browser's own storage and cleanup controls.</p>
+        </section>
+
+        <section class="policy-section" id="permissions">
+          <span class="section-number">05 / BROWSER PERMISSIONS</span>
+          <h2>Why the extension needs permissions</h2>
+          <p>GridSift requests only the browser permissions needed for its table-extraction workflow:</p>
+          <ul>
+            <li><strong>activeTab:</strong> gives GridSift access to the current tab after you invoke the extension.</li>
+            <li><strong>scripting:</strong> allows GridSift to run its table-detection and extraction code on the page you choose to scan.</li>
+            <li><strong>clipboardWrite:</strong> allows GridSift to copy selected table data when you click the copy action.</li>
+            <li><strong>downloads:</strong> allows GridSift to save the selected table as a CSV file when you click the download action.</li>
+          </ul>
+          <div class="policy-callout">GridSift is not intended to scan tabs continuously or collect browsing activity in the background. A scan begins when you choose to use the scan feature.</div>
+        </section>
+
+        <section class="policy-section" id="children">
+          <span class="section-number">06 / CHILDREN'S PRIVACY</span>
+          <h2>Use by children</h2>
+          <p>GridSift is a general-purpose productivity tool and is not designed to collect personal information from children. If you believe personal information has been provided to The Last Commit in connection with GridSift, contact us so we can review the matter.</p>
+        </section>
+
+        <section class="policy-section" id="changes">
+          <span class="section-number">07 / POLICY CHANGES</span>
+          <h2>Updates to this page</h2>
+          <p>We may revise this Privacy Policy when GridSift's functionality, permissions, or data practices change. The latest version will be published at this URL, with the updated date shown near the top of the page.</p>
+        </section>
+
+        <section class="policy-section" id="contact">
+          <span class="section-number">08 / CONTACT</span>
+          <h2>Questions about privacy?</h2>
+          <p>For questions about this policy or GridSift's data practices, contact The Last Commit using the support details below.</p>
+          <div class="policy-contact">
+            <div class="eyebrow">The team behind GridSift</div>
+            <p><strong>GridSift</strong> is a product built under The Last Commit.</p>
+            <p>Email: <a data-support-link data-support-address href="#">Add your support email in site-config.js</a><br>
+            Website: <a data-main-site href="https://thelastcommit.xyz">thelastcommit.xyz ↗</a></p>
+            <a href="support.html">Visit the support page ↗</a>
+          </div>
+        </section>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="footer-brand" href="index.html"><img src="assets/gridsift-mark.svg" alt="">GRIDSIFT</a>
+        <p>A tool from The Last Commit.</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> GridSift · The Last Commit</span>
+        <div class="footer-links">
+          <a href="index.html">Product</a>
+          <a href="about.html">About</a>
+          <a href="support.html">Support</a>
+          <a data-main-site href="https://thelastcommit.xyz">The Last Commit ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
